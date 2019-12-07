@@ -19,6 +19,7 @@ run:
 BUILD SUCCESSFUL (total time: 1 second)
 
 
+
 Esercizio 2: 
 
 Per accertarsi che i 2 threads (t1, t2) finiscano di elaborare 
@@ -54,6 +55,7 @@ BUILD SUCCESSFUL (total time: 1 second)
 run:
 1998
 BUILD SUCCESSFUL (total time: 1 second)
+
 
 
 Esercizio 3: 
