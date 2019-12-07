@@ -3,6 +3,7 @@ Documentazione MULTI-THREADING 23 Novembre:
 MULTI-THREADING / 23.11.19
 
 Esercizio 1:
+
 Si è realizzata una classe Inc1000 in un progetto con classe 
 contenente il Main TestInc1000, inizializzando una variabile
 Static (COUNT), in un in un ciclo for, che incrementa la
@@ -56,13 +57,15 @@ BUILD SUCCESSFUL (total time: 1 second)
 
 
 Esercizio 3: 
-pe revitare di avere conflitti tra i due threads, bisogna
+
+Per evitare di avere conflitti tra i due threads, bisogna
 fare uso della parola chiave Synchronized.
 Synchronized quando viene richiamato da un thread , sospende
 l' esecuzione degli altri thread presenti finchè il primo thread
 ( che ha richiamato il metodo Synchronized ) non termina
 l' esecuzione.
 Il risultato riscontrato è il seguente: 
+
 
 run:
 2000
