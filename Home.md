@@ -7,7 +7,7 @@ Esercizio 1:
 Si è realizzata una classe Inc1000 in un progetto con classe 
 contenente il Main TestInc1000, inizializzando una variabile
 Static (COUNT): una variabile STATICA ,anche detta variabile di classe, 
-è una variabile condivisa che, all'aumentare di quest' ultima in una classe, 
+è una variabile condivisa che, all'aumentare di quest' ultima in un oggetto della classe, 
 viene visualizzata anche in tutti gli altri oggetti della classe, in un in un ciclo for, che incrementa
 la variabile di 1 per 1000 volte.
 Con questo esercizio si vuole dimostrare che il main è un 
